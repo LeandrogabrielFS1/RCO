@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Escolar - Tabela de Turma</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>TURMA</h1>
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="tabela.html">VISÃO GERAL DA TURMA</a>
+        </nav>
+    </header>
+    <main>
+        <section class="tabela-section">
+            <h2>2 ANO B</h2>
+            <table id="tabela-alunos">
+                <thead>
+                    <tr>
+                        <th>Número de Chamada</th>
+                        <th>Nome do Aluno</th>
+                        <th>Nota 1º Trimestre</th>
+                        <th>Nota 2º Trimestre</th>
+                        <th>Nota 3º Trimestre</th>
+                        <th>Faltas</th>
+                        <th>Frequência (%)</th>
+                        <th>Observações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ana Silva</td>
+                        <td class="editable" contenteditable="true">8.5</td>
+                        <td class="editable" contenteditable="true">9.0</td>
+                        <td class="editable" contenteditable="true">7.5</td>
+                        <td>5</td>
+                        <td id="freq-ana">85%</td>
+                        <td class="editable" contenteditable="true" data-aluno="ana">Observação inicial para Ana.</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Bruno Santos</td>
+                        <td class="editable" contenteditable="true">7.0</td>
+                        <td class="editable" contenteditable="true">8.5</td>
+                        <td class="editable" contenteditable="true">9.0</td>
+                        <td>2</td>
+                        <td id="freq-bruno">95%</td>
+                        <td class="editable" contenteditable="true" data-aluno="bruno">Observação inicial para Bruno.</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Carlos Oliveira</td>
+                        <td class="editable" contenteditable="true">6.8</td>
+                        <td class="editable" contenteditable="true">7.2</td>
+                        <td class="editable" contenteditable="true">8.1</td>
+                        <td>3</td>
+                        <td id="freq-carlos">95%</td>
+                        <td class="editable" contenteditable="true" data-aluno="carlos">Observação inicial para Carlos.</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Daniela Pereira</td>
+                        <td class="editable" contenteditable="true">9.5</td>
+                        <td class="editable" contenteditable="true">8.7</td>
+                        <td class="editable" contenteditable="true">9.2</td>
+                        <td>1</td>
+                        <td id="freq-daniela">98%</td>
+                        <td class="editable" contenteditable="true" data-aluno="daniela">Observação inicial para Daniela.</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Eduardo Lima</td>
+                        <td class="editable" contenteditable="true">5.4</td>
+                        <td class="editable" contenteditable="true">6.0</td>
+                        <td class="editable" contenteditable="true">7.3</td>
+                        <td>7</td>
+                        <td id="freq-eduardo">88%</td>
+                        <td class="editable" contenteditable="true" data-aluno="eduardo">Observação inicial para Eduardo.</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Fernanda Costa</td>
+                        <td class="editable" contenteditable="true">8.9</td>
+                        <td class="editable" contenteditable="true">9.1</td>
+                        <td class="editable" contenteditable="true">8.5</td>
+                        <td>0</td>
+                        <td id="freq-fernanda">100%</td>
+                        <td class="editable" contenteditable="true" data-aluno="fernanda">Observação inicial para Fernanda.</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Gabriel Rodrigues</td>
+                        <td class="editable" contenteditable="true">7.6</td>
+                        <td class="editable" contenteditable="true">8.0</td>
+                        <td class="editable" contenteditable="true">7.8</td>
+                        <td>4</td>
+                        <td id="freq-gabriel">93%</td>
+                        <td class="editable" contenteditable="true" data-aluno="gabriel">Observação inicial para Gabriel.</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Helena Almeida</td>
+                        <td class="editable" contenteditable="true">9.0</td>
+                        <td class="editable" contenteditable="true">8.8</td>
+                        <td class="editable" contenteditable="true">9.3</td>
+                        <td>2</td>
+                        <td id="freq-helena">97%</td>
+                        <td class="editable" contenteditable="true" data-aluno="helena">Observação inicial para Helena.</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Igor Ferreira</td>
+                        <td class="editable" contenteditable="true">6.2</td>
+                        <td class="editable" contenteditable="true">7.1</td>
+                        <td class="editable" contenteditable="true">6.9</td>
+                        <td>6</td>
+                        <td id="freq-igor">90%</td>
+                        <td class="editable" contenteditable="true" data-aluno="igor">Observação inicial para Igor.</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Juliana Martins</td>
+                        <td class="editable" contenteditable="true">8.3</td>
+                        <td class="editable" contenteditable="true">8.7</td>
+                        <td class="editable" contenteditable="true">8.9</td>
+                        <td>1</td>
+                        <td id="freq-juliana">98%</td>
+                        <td class="editable" contenteditable="true" data-aluno="juliana">Observação inicial para Juliana.</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Kevin Souza</td>
+                        <td class="editable" contenteditable="true">5.8</td>
+                        <td class="editable" contenteditable="true">6.5</td>
+                        <td class="editable" contenteditable="true">7.0</td>
+                        <td>8</td>
+                        <td id="freq-kevin">87%</td>
+                        <td class="editable" contenteditable="true" data-aluno="kevin">Observação inicial para Kevin.</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Larissa Gomes</td>
+                        <td class="editable" contenteditable="true">9.2</td>
+                        <td class="editable" contenteditable="true">9.5</td>
+                        <td class="editable" contenteditable="true">9.0</td>
+                        <td>0</td>
+                        <td id="freq-larissa">100%</td>
+                        <td class="editable" contenteditable="true" data-aluno="larissa">Observação inicial para Larissa.</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Marcos Ribeiro</td>
+                        <td class="editable" contenteditable="true">7.4</td>
+                        <td class="editable" contenteditable="true">7.9</td>
+                        <td class="editable" contenteditable="true">8.2</td>
+                        <td>3</td>
+                        <td id="freq-marcos">95%</td>
+                        <td class="editable" contenteditable="true" data-aluno="marcos">Observação inicial para Marcos.</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Natalia Carvalho</td>
+                        <td class="editable" contenteditable="true">8.1</td>
+                        <td class="editable" contenteditable="true">8.4</td>
+                        <td class="editable" contenteditable="true">8.6</td>
+                        <td>2</td>
+                        <td id="freq-natalia">97%</td>
+                        <td class="editable" contenteditable="true" data-aluno="natalia">Observação inicial para Natalia.</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Otavio Barbosa</td>
+                        <td class="editable" contenteditable="true">6.7</td>
+                        <td class="editable" contenteditable="true">7.3</td>
+                        <td class="editable" contenteditable="true">7.5</td>
+                        <td>5</td>
+                        <td id="freq-otavio">92%</td>
+                        <td class="editable" contenteditable="true" data-aluno="otavio">Observação inicial para Otavio.</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Patricia Dias</td>
+                        <td class="editable" contenteditable="true">9.4</td>
+                        <td class="editable" contenteditable="true">9.1</td>
+                        <td class="editable" contenteditable="true">9.3</td>
+                        <td>1</td>
+                        <td id="freq-patricia">98%</td>
+                        <td class="editable" contenteditable="true" data-aluno="patricia">Observação inicial para Patricia.</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Quintino Nunes</td>
+                        <td class="editable" contenteditable="true">5.5</td>
+                        <td class="editable" contenteditable="true">6.2</td>
+                        <td class="editable" contenteditable="true">6.8</td>
+                        <td>9</td>
+                        <td id="freq-quintino">85%</td>
+                        <td class="editable" contenteditable="true" data-aluno="quintino">Observação inicial para Quintino.</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Rafaela Teixeira</td>
+                        <td class="editable" contenteditable="true">8.7</td>
+                        <td class="editable" contenteditable="true">8.9</td>
+                        <td class="editable" contenteditable="true">9.1</td>
+                        <td>0</td>
+                        <td id="freq-rafaela">100%</td>
+                        <td class="editable" contenteditable="true" data-aluno="rafaela">Observação inicial para Rafaela.</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Samuel Lopes</td>
+                        <td class="editable" contenteditable="true">7.1</td>
+                        <td class="editable" contenteditable="true">7.7</td>
+                        <td class="editable" contenteditable="true">8.0</td>
+                        <td>4</td>
+                        <td id="freq-samuel">93%</td>
+                        <td class="editable" contenteditable="true" data-aluno="samuel">Observação inicial para Samuel.</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Tatiana Mendes</td>
+                        <td class="editable" contenteditable="true">8.4</td>
+                        <td class="editable" contenteditable="true">8.6</td>
+                        <td class="editable" contenteditable="true">8.8</td>
+                        <td>2</td>
+                        <td id="freq-tatiana">97%</td>
+                        <td class="editable" contenteditable="true" data-aluno="tatiana">Observação inicial para Tatiana.</td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Ulisses Vieira</td>
+                        <td class="editable" contenteditable="true">6.9</td>
+                        <td class="editable" contenteditable="true">7.4</td>
+                        <td class="editable" contenteditable="true">7.7</td>
+                        <td>6</td>
+                        <td id="freq-ulisses">90%</td>
+                        <td class="editable" contenteditable="true" data-aluno="ulisses">Observação inicial para Ulisses.</td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Vanessa Castro</td>
+                        <td class="editable" contenteditable="true">9.3</td>
+                        <td class="editable" contenteditable="true">9.0</td>
+                        <td class="editable" contenteditable="true">9.4</td>
+                        <td>1</td>
+                        <td id="freq-vanessa">98%</td>
+                        <td class="editable" contenteditable="true" data-aluno="vanessa">Observação inicial para Vanessa.</td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Wagner Silva</td>
+                        <td class="editable" contenteditable="true">5.9</td>
+                        <td class="editable" contenteditable="true">6.3</td>
+                        <td class="editable" contenteditable="true">6.7</td>
+                        <td>8</td>
+                        <td id="freq-wagner">87%</td>
+                        <td class="editable" contenteditable="true" data-aluno="wagner">Observação inicial para Wagner.</td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Xavier Pinto</td>
+                        <td class="editable" contenteditable="true">7.8</td>
+                        <td class="editable" contenteditable="true">8.2</td>
+                        <td class="editable" contenteditable="true">8.4</td>
+                        <td>3</td>
+                        <td id="freq-xavier">95%</td>
+                        <td class="editable" contenteditable="true" data-aluno="xavier">Observação inicial para Xavier.</td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Yasmin Rocha</td>
+                        <td class="editable" contenteditable="true">8.6</td>
+                        <td class="editable" contenteditable="true">8.8</td>
+                        <td class="editable" contenteditable="true">9.0</td>
+                        <td>0</td>
+                        <td id="freq-yasmin">100%</td>
+                        <td class="editable" contenteditable="true" data-aluno="yasmin">Observação inicial para Yasmin.</td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Zoe Fernandes</td>
+                        <td class="editable" contenteditable="true">6.4</td>
+                        <td class="editable" contenteditable="true">7.0</td>
+                        <td class="editable" contenteditable="true">7.2</td>
+                        <td>7</td>
+                        <td id="freq-zoe">88%</td>
+                        <td class="editable" contenteditable="true" data-aluno="zoe">Observação inicial para Zoe.</td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Andre Luiz</td>
+                        <td class="editable" contenteditable="true">7.5</td>
+                        <td class="editable" contenteditable="true">8.1</td>
+                        <td class="editable" contenteditable="true">8.3</td>
+                        <td>4</td>
+                        <td id="freq-andre">93%</td>
+                        <td class="editable" contenteditable="true" data-aluno="andre">Observação inicial para Andre.</td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Beatriz Monteiro</td>
+                        <td class="editable" contenteditable="true">9.1</td>
+                        <td class="editable" contenteditable="true">9.3</td>
+                        <td class="editable" contenteditable="true">9.2</td>
+                        <td>1</td>
+                        <td id="freq-beatriz">98%</td>
+                        <td class="editable" contenteditable="true" data-aluno="beatriz">Observação inicial para Beatriz.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+        <!-- Conteúdo da Tab "Adicionar Aluno" -->
+        <div id="adicionar" class="tab-content">
+            <section class="form-section">
+                <h2>Adicionar Novo Aluno</h2>
+                <form id="form-aluno">
+                    <label for="nome">Nome do Aluno:</label>
+                    <input type="text" id="nome" required placeholder="Ex: João Silva">
+
+                    <label for="nota1">Nota 1º Trimestre:</label>
+                    <input type="number" id="nota1" min="0" max="10" step="0.1" required placeholder="Ex: 8.5">
+
+                    <label for="nota2">Nota 2º Trimestre:</label>
+                    <input type="number" id="nota2" min="0" max="10" step="0.1" required placeholder="Ex: 9.0">
+
+                    <label for="nota3">Nota 3º Trimestre:</label>
+                    <input type="number" id="nota3" min="0" max="10" step="0.1" required placeholder="Ex: 7.5">
+
+                    <label for="faltas">Faltas:</label>
+                    <input type="number" id="faltas" min="0" required placeholder="Ex: 5">
+
+                    <label for="observacao">Observações:</label>
+                    <textarea id="observacao" placeholder="Digite observações iniciais..."></textarea>
+
+                    <button type="submit" class="btn-neon">Adicionar Aluno</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Sistema Escolar. Todos os direitos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
